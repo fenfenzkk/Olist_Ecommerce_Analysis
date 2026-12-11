@@ -1,0 +1,9 @@
+# 原始公开数据由使用者从 Kaggle 下载，不提交到 Git 仓库
+data/raw/*.csv
+
+# 客户级 RFM 导出明细无需公开，汇总结果已写入报告
+output/RFM分类.csv
+
+# Power BI / 编辑器临时文件
+*.tmp
+~$*
